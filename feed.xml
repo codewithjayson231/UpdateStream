@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+    <title>UpdateStream - Real-Time News. Archived Intelligence.</title>
+    <link>https://yourusername.github.io/updatestream/</link>
+    <description>Curated news summaries, breaking stories, and verified research in a clean, searchable format.</description>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 28 Jan 2026 00:00:00 GMT</lastBuildDate>
+    <atom:link href="https://yourusername.github.io/updatestream/feed.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+        <title>AI Breakthrough: New Model Achieves Human-Level Reasoning</title>
+        <link>https://yourusername.github.io/updatestream/article/ai-breakthrough-human-level-reasoning.html</link>
+        <description>Researchers announce significant advancement in artificial intelligence capabilities, marking a milestone in machine reasoning and problem-solving.</description>
+        <pubDate>Tue, 28 Jan 2026 00:00:00 GMT</pubDate>
+        <category>Technology</category>
+        <guid>https://yourusername.github.io/updatestream/article/ai-breakthrough-human-level-reasoning.html</guid>
+    </item>
+    
+</channel>
+</rss>

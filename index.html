@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UpdateStream - Real-Time News. Archived Intelligence. Curated news summaries, breaking stories, and verified research.">
+    <meta name="keywords" content="news, archive, research, breaking news, politics, technology, health, finance">
+    <meta property="og:title" content="UpdateStream - Real-Time News Archive">
+    <meta property="og:description" content="Curated news summaries and verified research in a searchable format">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@StreamNews4U">
+    <title>UpdateStream - Real-Time News. Archived Intelligence.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <a href="/">
+                        <span class="logo-text">UpdateStream</span>
+                        <span class="logo-tagline">StreamNews4U</span>
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="/" class="active">Home</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="research.html">Research</a></li>
+                    <li><a href="timelines.html">Timelines</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="dropdown-toggle">Topics</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="topics/politics.html">Politics</a></li>
+                            <li><a href="topics/tech.html">Technology</a></li>
+                            <li><a href="topics/health.html">Health</a></li>
+                            <li><a href="topics/finance.html">Finance</a></li>
+                            <li><a href="topics/science.html">Science</a></li>
+                            <li><a href="topics/world.html">World</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="newsletter.html" class="btn-newsletter">Newsletter</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title fade-in">Real-Time News.<br>Archived Intelligence.</h1>
+                <p class="hero-subtitle fade-in-delay">Curated summaries, breaking stories, and verified research — all in one searchable archive.</p>
+                <div class="hero-cta fade-in-delay-2">
+                    <a href="news.html" class="btn btn-primary">Explore Archive</a>
+                    <a href="newsletter.html" class="btn btn-secondary">Subscribe</a>
+                </div>
+                <div class="hero-stats fade-in-delay-3">
+                    <div class="stat">
+                        <span class="stat-number" data-target="5420">0</span>
+                        <span class="stat-label">Articles Archived</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="128">0</span>
+                        <span class="stat-label">Timelines</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-label">Research Reports</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box glass">
+                <input type="text" id="searchInput" placeholder="Search articles, topics, sources..." class="search-input">
+                <button class="search-btn">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M9 17A8 8 0 1 0 9 1a8 8 0 0 0 0 16zM18 18l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="search-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="politics">Politics</button>
+                <button class="filter-btn" data-filter="tech">Tech</button>
+                <button class="filter-btn" data-filter="health">Health</button>
+                <button class="filter-btn" data-filter="finance">Finance</button>
+                <button class="filter-btn" data-filter="science">Science</button>
+                <button class="filter-btn" data-filter="world">World</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest News Grid -->
+    <section class="news-grid">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest Updates</h2>
+                <a href="news.html" class="view-all">View All →</a>
+            </div>
+            <div class="grid" id="newsGrid">
+                <!-- News cards will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Ad Placement 1 -->
+    <div class="ad-container">
+        <div class="container">
+            <div class="ad-placeholder glass">
+                <p class="ad-label">Advertisement</p>
+                <!-- Google AdSense Code Here -->
+                <div class="ad-content">
+                    <p>728x90 Banner Ad</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Trending Timelines -->
+    <section class="timelines-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trending Timelines</h2>
+                <a href="timelines.html" class="view-all">View All →</a>
+            </div>
+            <div class="timeline-grid">
+                <div class="timeline-card glass">
+                    <div class="timeline-icon">📊</div>
+                    <h3>AI Regulation Evolution</h3>
+                    <p>Track the development of AI policies and regulations from 2023-2026</p>
+                    <div class="timeline-meta">
+                        <span class="event-count">24 Events</span>
+                        <span class="update-date">Updated 2 days ago</span>
+                    </div>
+                </div>
+                <div class="timeline-card glass">
+                    <div class="timeline-icon">🌍</div>
+                    <h3>Climate Action Summit</h3>
+                    <p>Major climate agreements and international commitments</p>
+                    <div class="timeline-meta">
+                        <span class="event-count">18 Events</span>
+                        <span class="update-date">Updated 5 days ago</span>
+                    </div>
+                </div>
+                <div class="timeline-card glass">
+                    <div class="timeline-icon">💰</div>
+                    <h3>Federal Reserve Decisions</h3>
+                    <p>Interest rate changes and economic policy shifts</p>
+                    <div class="timeline-meta">
+                        <span class="event-count">32 Events</span>
+                        <span class="update-date">Updated today</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Explore by Category</h2>
+            <div class="categories-grid">
+                <a href="topics/politics.html" class="category-card glass">
+                    <div class="category-icon">🏛️</div>
+                    <h3>Politics</h3>
+                    <p>845 Articles</p>
+                </a>
+                <a href="topics/tech.html" class="category-card glass">
+                    <div class="category-icon">💻</div>
+                    <h3>Technology</h3>
+                    <p>1,234 Articles</p>
+                </a>
+                <a href="topics/health.html" class="category-card glass">
+                    <div class="category-icon">🏥</div>
+                    <h3>Health</h3>
+                    <p>567 Articles</p>
+                </a>
+                <a href="topics/finance.html" class="category-card glass">
+                    <div class="category-icon">💵</div>
+                    <h3>Finance</h3>
+                    <p>923 Articles</p>
+                </a>
+                <a href="topics/science.html" class="category-card glass">
+                    <div class="category-icon">🔬</div>
+                    <h3>Science</h3>
+                    <p>678 Articles</p>
+                </a>
+                <a href="topics/world.html" class="category-card glass">
+                    <div class="category-icon">🌐</div>
+                    <h3>World</h3>
+                    <p>1,173 Articles</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- X Feed Integration -->
+    <section class="twitter-section">
+        <div class="container">
+            <div class="twitter-container glass">
+                <div class="twitter-header">
+                    <h2>Follow @StreamNews4U</h2>
+                    <a href="https://twitter.com/StreamNews4U" target="_blank" rel="noopener" class="twitter-follow-btn">Follow</a>
+                </div>
+                <div class="twitter-feed" id="twitterFeed">
+                    <!-- Twitter timeline embed -->
+                    <a class="twitter-timeline" data-height="500" data-theme="dark" href="https://twitter.com/StreamNews4U?ref_src=twsrc%5Etfw">Tweets by StreamNews4U</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-box glass">
+                <div class="newsletter-content">
+                    <h2>Stay Informed</h2>
+                    <p>Get daily summaries and breaking news delivered to your inbox</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required class="newsletter-input">
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+                <p class="newsletter-privacy">We respect your privacy. Unsubscribe anytime.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>UpdateStream</h3>
+                    <p>Real-Time News. Archived Intelligence.</p>
+                    <div class="social-links">
+                        <a href="https://twitter.com/StreamNews4U" target="_blank" rel="noopener" aria-label="Twitter">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="news.html">News Archive</a></li>
+                        <li><a href="research.html">Research</a></li>
+                        <li><a href="timelines.html">Timelines</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="topics/politics.html">Politics</a></li>
+                        <li><a href="topics/tech.html">Technology</a></li>
+                        <li><a href="topics/health.html">Health</a></li>
+                        <li><a href="topics/finance.html">Finance</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="about.html#editorial">Editorial Standards</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 UpdateStream. All rights reserved.</p>
+                <p>Built with ❤️ for truth and transparency</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
